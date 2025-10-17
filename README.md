@@ -22,7 +22,7 @@ It’s a simple RESTful API that returns user profile details, the current UTC t
   "fact": "Cats sleep 70% of their lives."
 }
 
-git clone https://github.com/<your-username>/hng-stage0-backend.git
+git clone https://github.com/Glory-mmachi/hng-stage0-backend.git
 cd hng-stage0
 
 npm install
